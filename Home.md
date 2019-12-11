@@ -1,6 +1,6 @@
 Welcome to the school wiki!
 
-* [source](wiki:source)
+* [source](https://github.com/mandras28/school/wiki/Source)
 * test
 * helpers
 * data
