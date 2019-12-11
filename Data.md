@@ -9,7 +9,7 @@ Defined in [test_case.lst](https://github.com/mandras28/school/blob/master/test_
 * _test case name_ should be quoted if necessary:  
 > "list class 1A"  
 * _script file name_  
-e. g. [_lst_class_1A.sh_](https://github.com/mandras28/school/blob/master/lst_class_1A.sh) calls the helper script [list.sh](https://github.com/mandras28/school/blob/master/list.sh). This helper script wraps the curl call.  
+e. g. [_lst_class_1A.sh_](https://github.com/mandras28/school/blob/master/lst_class_1A.sh) calls the helper script [list.sh](https://github.com/mandras28/school/blob/master/list.sh). This [[helper script|Helpers]] wraps the curl call.  
 
 > #! /bin/bash  
 >  
